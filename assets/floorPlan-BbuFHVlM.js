@@ -1,0 +1,1 @@
+const t={width:20,height:17,centerZ:2.4,stations:{seal:[-6.38,-3.03],wash:[.86,-4.13],frames:[1.76,-1.25],cut:[4.94,2.99],lift:[-5.34,7.27],rack:[-2.17,-1.38]},room:[7.31,-3.68],entry:[8.94,-.63]};export{t as p};
